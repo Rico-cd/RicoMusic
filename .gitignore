@@ -1,0 +1,17 @@
+# 安装包**要**进仓库：站点直接把 APK 放在 downloads/ 里，
+# 用户点按钮就从本站下载，不依赖任何外部服务。
+# 提醒：每次更新会新增一个约 17MB 的历史对象，几十个版本后仓库会变大。
+!downloads/*.apk
+
+# 原始截图素材（合计约 12MB）不进仓库：线上用的是 assets/shots/*.webp，
+# 原图留在本地当素材源即可。
+/*.jpg
+
+_site/
+
+# 本地密钥文件：只在你这台电脑上存在，绝不提交。
+feishu.config.json
+
+.DS_Store
+Thumbs.db
+desktop.ini
