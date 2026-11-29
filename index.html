@@ -944,7 +944,7 @@ footer a:hover{color:var(--ink)}
 
   /* ══════════════════════════════════════════════════════════════════
      发新版只改这一块：
-       1. downloadUrl —— 飞书云盘文件的下载直链
+       1. downloadUrl —— 飞书云盘文件的分享页链接（点击新标签打开）
        2. versionName / versionCode
        3. updateDate —— 更新日期
        4. changelog  —— 一句话，和 App 里飞书表格保持一致
@@ -1038,7 +1038,7 @@ footer a:hover{color:var(--ink)}
 
   $$("[data-download]").forEach(function (a) {
     a.addEventListener("click", function () {
-      toast(VER ? "正在从飞书下载 " + VER + "…" : "正在下载安装包…");
+      toast(VER ? "正在打开飞书下载页 " + VER + "…" : "正在打开飞书下载页…");
     });
   });
 
